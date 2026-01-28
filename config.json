@@ -1,0 +1,42 @@
+{
+  "paths":
+  {
+    "songs": "songs.csv",
+    "mel_cache": "MelodAIc-mels-cache",
+    "neural_network": "network.xml",
+    "new_songs": "new_songs",
+    "liked_songs": "new_songs/like",
+    "disliked_songs": "new_songs/dislike"
+  },
+  "mels":
+  {
+    "mel_bins": 128,
+    "slices": 60
+  },
+  "youtube":
+  {
+    "length_limit": 480 ,"seconds":""
+  },
+  "training":
+  {
+    "max_mels": 500,
+    "pool_size": 2,
+    "shuffle_songs": true,
+    "hidden_nodes": 15,
+    "momentum": 0.1,
+    "learning_rate": 0.01,
+    "weight_decay": 0.01,
+    "max_epochs": 800,
+    "verbose": true
+  },
+  "discovery":
+  {
+    "pool_size": 6,
+    "max_find": 757,
+    "max_save": 20,
+    "max_related_age": null,
+    "print_table_interval": 3,
+    "print_table_limit": null
+  },
+  "prompt": "d-_-b "
+}
